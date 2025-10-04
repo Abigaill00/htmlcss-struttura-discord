@@ -1,0 +1,58 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+header {
+    background: lightblue;
+    padding: 1em 0 5px 0;
+}
+
+#header-container {
+    background: orange;
+}
+
+.boxed {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.dashed {
+    border: dashed 2px black;
+}
+
+
+.flex-container {
+    display: flex;
+}
+
+.nav-logo {
+    width: 20%;
+}
+
+.nav-links {
+    width: 60%;
+}
+
+.nav-login {
+    width: 20%;
+}
+
+.nav-logo,
+.nav-links,
+.nav-login {
+    padding: 1em;
+}
+
+#jumbotron {
+    background-color: blue;
+    height: 100px;
+    margin-top: 10px;
+}
